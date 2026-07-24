@@ -11,7 +11,7 @@ Komplett neue Website für das **Haarstudio 1, Bergstraße 1A, 23879 Mölln** �
 
 ## Das Konzept: „Einfach 1A."
 
-Die Adresse **Bergstraße 1A** wird zur Marke: Die „1" ist Signatur-Element (riesige konturierte Ziffer mit Parallax), „1A" zieht sich als Gütesiegel durch alle Sektionen. Frisches Editorial-Design in Porzellan/Kobalt – bewusst eine Klasse über dem üblichen Kleinstadt-Friseur-Auftritt.
+Die Adresse **Bergstraße 1A** wird zur Marke: Die „1" ist Signatur-Element (riesige konturierte Ziffer mit Parallax), „1A" zieht sich als Gütesiegel durch alle Sektionen. Frisches Editorial-Design in Rot-Grau (Warmgrau, Anthrazit, sattes Rot) – bewusst eine Klasse über dem üblichen Kleinstadt-Friseur-Auftritt.
 
 - **Typografie:** Bricolage Grotesque (Display) + Instrument Serif kursiv (Akzente) + Hanken Grotesk (Text) – alle lokal gehostet.
 - **Split-Hero Damen/Herren** mit Hover-/Tap-Interaktion, Ticker, Leistungs-Liste mit Bild-Reveal.
